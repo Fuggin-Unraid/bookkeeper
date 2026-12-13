@@ -1,6 +1,6 @@
 services:
   bookkeeper:
-    image: ghcr.io/fugginold/bookkeeper:latest
+    image: ghcr.io/fuggin-unraid/bookkeeper:latest
     container_name: bookkeeper
     restart: unless-stopped
     user: "99:100"            # Unraid nobody:users; change or remove on other hosts

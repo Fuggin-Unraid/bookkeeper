@@ -73,7 +73,7 @@ Or with `docker run`:
 ```bash
 sudo mkdir -p /srv/bookkeeper && sudo chown 99:100 /srv/bookkeeper
 docker run -d --name bookkeeper --restart unless-stopped --user 99:100 \
-  -p 8090:8080 -v /srv/bookkeeper:/data ghcr.io/fugginold/bookkeeper:latest
+  -p 8090:8080 -v /srv/bookkeeper:/data ghcr.io/fuggin-unraid/bookkeeper:latest
 ```
 
 ## Settings
@@ -198,6 +198,6 @@ All `/api/` routes except `/api/health`, `/api/login` and `/api/setup` need a si
 Arase (MIT); see `app/static/vendor/`. Book data and covers: Open Library (Internet
 Archive).
 
-Questions and bugs: [GitHub issues](https://github.com/FugginOld/bookkeeper/issues).
+Questions and bugs: [GitHub issues](https://github.com/Fuggin-Unraid/bookkeeper/issues).
 
 Book Keeper is not affiliated with, endorsed by, or sponsored by Lime Technology or Unraid.
