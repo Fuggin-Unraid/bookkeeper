@@ -15,7 +15,7 @@
 - Work on `dev` in both repos. Nothing is merged to `main`, pushed, tagged or submitted without explicit approval.
 - LF line endings in everything committed.
 - Both repos are public: no names, addresses, hostnames or local paths in any new or edited file.
-- Image `ghcr.io/fugginold/bookkeeper`, amd64 only. Container name `bookkeeper`. Host port 8090, container port 8080. Data `/mnt/user/appdata/bookkeeper` to `/data`, run as `99:100`.
+- Image `ghcr.io/fugginold-unraid/bookkeeper`, amd64 only. Container name `bookkeeper`. Host port 8090, container port 8080. Data `/mnt/user/appdata/bookkeeper` to `/data`, run as `99:100`.
 - Account rules unchanged: name 1 to 64 characters, password at least 8.
 - Tests: `python -m pytest -q -p no:cacheprovider` (session venv), `node tests/test_theme.js`, `node --check app/static/app.js`.
 
@@ -130,7 +130,7 @@ Add `/api/setup` to the skip tuple in `test_every_api_route_needs_a_session`.
 ```yaml
 name: docker
 
-# Publishes ghcr.io/fugginold/bookkeeper, the image the Unraid template pulls.
+# Publishes ghcr.io/fugginold-unraid/bookkeeper, the image the Unraid template pulls.
 on:
   push:
     branches: [dev, main]
@@ -190,7 +190,7 @@ jobs:
 **Files:** Create `LICENSE`. Modify `README.md`, `docker-compose.yml`, `docs/superpowers/{specs,plans}/*`, `tests/test_api.py`, `tests/test_users.py`
 
 - [ ] **Step 1: `LICENSE`** — standard MIT text, `Copyright (c) 2026 FugginOld`.
-- [ ] **Step 2: `docker-compose.yml`** — `image: ghcr.io/fugginold/bookkeeper:latest`, drop `build:`, ports `"8090:8080"`, keep the rest.
+- [ ] **Step 2: `docker-compose.yml`** — `image: ghcr.io/fugginold-unraid/bookkeeper:latest`, drop `build:`, ports `"8090:8080"`, keep the rest.
 - [ ] **Step 3: Rewrite `README.md`** for an Unraid user, sections in this order:
   1. What it is, with the logo (`app/static/icon-192.png`) and the existing feature list.
   2. Install on Unraid: Apps tab, search `bookkeeper`, apply, open `http://<server>:8090`.
@@ -217,8 +217,8 @@ jobs:
 <?xml version="1.0"?>
 <Container version="2">
   <Name>bookkeeper</Name>
-  <Repository>ghcr.io/fugginold/bookkeeper:latest</Repository>
-  <Registry>https://github.com/FugginOld/bookkeeper/pkgs/container/bookkeeper</Registry>
+  <Repository>ghcr.io/fugginold-unraid/bookkeeper:latest</Repository>
+  <Registry>https://github.com/FugginOld-Unraid/bookkeeper/pkgs/container/bookkeeper</Registry>
   <Branch>
     <Tag>latest</Tag>
     <TagDescription>Latest release</TagDescription>
@@ -227,8 +227,8 @@ jobs:
   <MyIP/>
   <Shell>bash</Shell>
   <Privileged>false</Privileged>
-  <Support>https://github.com/Fuggin-Unraid/bookkeeper/issues</Support>
-  <Project>https://github.com/Fuggin-Unraid/bookkeeper</Project>
+  <Support>https://github.com/FugginOld-Unraid/bookkeeper/issues</Support>
+  <Project>https://github.com/FugginOld-Unraid/bookkeeper</Project>
   <Overview>
     Book Keeper is a self-hosted tracker for the books you own and read. Scan a barcode or
     search Open Library, keep bookmarks, mark books finished, follow series and export to CSV.
@@ -242,10 +242,10 @@ jobs:
   </Overview>
   <Category>MediaApp:Books Productivity:</Category>
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
-  <TemplateURL>https://raw.githubusercontent.com/Fuggin-Unraid/unraid-templates/main/templates/bookkeeper.xml</TemplateURL>
-  <ReadMe>https://raw.githubusercontent.com/Fuggin-Unraid/bookkeeper/main/README.md</ReadMe>
+  <TemplateURL>https://raw.githubusercontent.com/FugginOld-Unraid/unraid-templates/main/templates/bookkeeper.xml</TemplateURL>
+  <ReadMe>https://raw.githubusercontent.com/FugginOld-Unraid/bookkeeper/main/README.md</ReadMe>
   <!-- Pinned to a commit so the URL never changes under CA's icon cache. -->
-  <Icon>https://raw.githubusercontent.com/Fuggin-Unraid/bookkeeper/afecf40/app/static/icon-512.png</Icon>
+  <Icon>https://raw.githubusercontent.com/FugginOld-Unraid/bookkeeper/afecf40/app/static/icon-512.png</Icon>
   <ExtraSearchTerms>book books library reading isbn barcode scanner bookmark series openlibrary</ExtraSearchTerms>
   <Requires/>
   <License>MIT</License>
@@ -266,7 +266,7 @@ jobs:
 
 Use the full 40-character SHA of `afecf40` in `<Icon>`.
 
-- [ ] **Step 2: Templates README** — add under Contents: `` `templates/bookkeeper.xml` — [bookkeeper](https://github.com/Fuggin-Unraid/bookkeeper) ``.
+- [ ] **Step 2: Templates README** — add under Contents: `` `templates/bookkeeper.xml` — [bookkeeper](https://github.com/FugginOld-Unraid/bookkeeper) ``.
 - [ ] **Step 3: Verify.** The XML parses (`python -c "import xml.etree.ElementTree as E; E.parse('templates/bookkeeper.xml')"`); the icon URL returns 200 `image/png`; `git ls-files --eol` shows `i/lf`. Expected: all true.
 - [ ] **Step 4: Commit** `feat: add the Book Keeper template`
 
