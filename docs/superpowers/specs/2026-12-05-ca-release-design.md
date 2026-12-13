@@ -17,7 +17,7 @@ using it without a command line.
 
 **Image**
 
-- GitHub Actions publishing to `ghcr.io/fugginold/bookkeeper`: **chosen**, the
+- GitHub Actions publishing to `ghcr.io/fugginold-unraid/bookkeeper`: **chosen**, the
   same route as Topographer.
 - Docker Hub: another account and secret for the same result.
 

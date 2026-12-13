@@ -1,6 +1,6 @@
 name: docker
 
-# Publishes ghcr.io/fuggin-unraid/bookkeeper, the image the Unraid template pulls.
+# Publishes ghcr.io/fugginold-unraid/bookkeeper, the image the Unraid template pulls.
 on:
   push:
     branches: [dev, main]
