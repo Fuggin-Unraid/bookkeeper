@@ -227,8 +227,8 @@ jobs:
   <MyIP/>
   <Shell>bash</Shell>
   <Privileged>false</Privileged>
-  <Support>https://github.com/FugginOld/bookkeeper/issues</Support>
-  <Project>https://github.com/FugginOld/bookkeeper</Project>
+  <Support>https://github.com/Fuggin-Unraid/bookkeeper/issues</Support>
+  <Project>https://github.com/Fuggin-Unraid/bookkeeper</Project>
   <Overview>
     Book Keeper is a self-hosted tracker for the books you own and read. Scan a barcode or
     search Open Library, keep bookmarks, mark books finished, follow series and export to CSV.
@@ -242,10 +242,10 @@ jobs:
   </Overview>
   <Category>MediaApp:Books Productivity:</Category>
   <WebUI>http://[IP]:[PORT:8080]/</WebUI>
-  <TemplateURL>https://raw.githubusercontent.com/FugginOld/unraid-templates/main/templates/bookkeeper.xml</TemplateURL>
-  <ReadMe>https://raw.githubusercontent.com/FugginOld/bookkeeper/main/README.md</ReadMe>
+  <TemplateURL>https://raw.githubusercontent.com/Fuggin-Unraid/unraid-templates/main/templates/bookkeeper.xml</TemplateURL>
+  <ReadMe>https://raw.githubusercontent.com/Fuggin-Unraid/bookkeeper/main/README.md</ReadMe>
   <!-- Pinned to a commit so the URL never changes under CA's icon cache. -->
-  <Icon>https://raw.githubusercontent.com/FugginOld/bookkeeper/afecf40/app/static/icon-512.png</Icon>
+  <Icon>https://raw.githubusercontent.com/Fuggin-Unraid/bookkeeper/afecf40/app/static/icon-512.png</Icon>
   <ExtraSearchTerms>book books library reading isbn barcode scanner bookmark series openlibrary</ExtraSearchTerms>
   <Requires/>
   <License>MIT</License>
@@ -266,7 +266,7 @@ jobs:
 
 Use the full 40-character SHA of `afecf40` in `<Icon>`.
 
-- [ ] **Step 2: Templates README** — add under Contents: `` `templates/bookkeeper.xml` — [bookkeeper](https://github.com/FugginOld/bookkeeper) ``.
+- [ ] **Step 2: Templates README** — add under Contents: `` `templates/bookkeeper.xml` — [bookkeeper](https://github.com/Fuggin-Unraid/bookkeeper) ``.
 - [ ] **Step 3: Verify.** The XML parses (`python -c "import xml.etree.ElementTree as E; E.parse('templates/bookkeeper.xml')"`); the icon URL returns 200 `image/png`; `git ls-files --eol` shows `i/lf`. Expected: all true.
 - [ ] **Step 4: Commit** `feat: add the Book Keeper template`
 
